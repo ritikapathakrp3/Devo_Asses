@@ -1,0 +1,2 @@
+Checkov scan results (sample) - 2025-10-21T20:19:15.916439Z
+No high risk checks found in this demo output. (Replace with real checkov output after running locally)

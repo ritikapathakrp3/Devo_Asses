@@ -1,0 +1,6 @@
+skip-check:
+  - CKV_AWS_20  # Skip S3 bucket logging check for simulated environment
+  - CKV_AWS_41  # Skip KMS encryption check for simulated demo
+  - CKV_AWS_108 # Skip EBS volume encryption for local simulation
+framework: terraform
+output_format: cli

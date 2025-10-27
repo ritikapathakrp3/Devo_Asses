@@ -1,0 +1,1 @@
+Run `kubectl apply --dry-run=client -f .` to validate manifests locally.
